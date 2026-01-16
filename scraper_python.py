@@ -7,4 +7,6 @@ def scrape():
     soup = BeautifulSoup(response.text, 'html.parser')
     print(soup)
 
-scrape()
+if __name__ == '__main__' :
+    # scrape()
+    print(__name__)
